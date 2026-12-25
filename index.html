@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L’Appel du Code – Python en seconde</title>
+<meta name="claude:search" content="Site ludique pour apprendre Python en classe de seconde : sept mondes à débloquer, chacun avec sa propre ambiance visuelle sobre, des niveaux très progressifs, une voiture à piloter avec du code, des mini-jeux sur les types et des points d’expérience. Variables, boucles for et while, conditions et fonctions, avec cours, coups de pouce et console libre.">
+<!-- Styles : l'ordre compte (base -> mondes -> cours -> mini-jeux) -->
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/worlds.css">
+<link rel="stylesheet" href="css/course.css">
+<link rel="stylesheet" href="css/minigames.css">
+<link rel="stylesheet" href="css/ambiance.css">
+</head>
+<body>
+<header>
+  <h1 onclick="go('')">🐍 L’Appel du Code</h1>
+  <span class="sp"></span>
+  <span class="pill" id="score"></span>
+  <button onclick="go('console')">Console libre</button>
+  <button id="sv" class="ib" data-tip="Sauvegarder" aria-label="Sauvegarder"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 3h14l4 4v14H3z" fill="#6f8fb8" stroke="#1b2350" stroke-width="1.2" stroke-linejoin="round"/><rect x="6" y="3" width="9" height="6" fill="#d5dfec"/><rect x="12" y="4" width="2" height="4" fill="#6f8fb8"/><rect x="6" y="13" width="12" height="8" rx="1" fill="#f1f3f5"/><rect x="8" y="15" width="8" height="1.2" fill="#adb5bd"/><rect x="8" y="17.5" width="6" height="1.2" fill="#adb5bd"/></svg></button><button id="ld" class="ib" data-tip="Charger une sauvegarde" aria-label="Charger une sauvegarde"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 6a2 2 0 0 1 2-2h5l2 2.5h9a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" fill="#d9b86a" stroke="#8a6a2a" stroke-width="1.2" stroke-linejoin="round"/><path d="M2 10h20v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" fill="#e6cb8a"/></svg></button><input type="file" id="ldf" accept=".json,application/json" hidden><button id="fr" title="Codes des mondes et accès professeur">🔒</button>
+</header>
+<nav id="tabs"></nav>
+<main id="app"></main>
+<footer class="cr">Réalisé par ProfAuCarré avec l’aide de Claude (IA)</footer>
+
+<!-- Scripts : l'ordre compte (chaque fichier complète ou modifie le précédent) -->
+<script src="js/vendor/skulpt.js"></script>
+<script src="js/app.js"></script>
+<script src="js/patch-seconde.js"></script>
+<script src="js/patch-monde1-operations.js"></script>
+<script src="js/patch-monde1-parcours.js"></script>
+<script src="js/mini-jeux-types.js"></script>
+<script src="js/carte-serpentin.js"></script>
+<script src="js/syntaxe-stricte.js"></script>
+<script src="js/theme-mondes.js"></script>
+<script src="js/ambiance.js"></script>
+<script src="js/cours-loader.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

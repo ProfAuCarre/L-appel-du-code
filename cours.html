@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>L’Appel du Code – Cours</title>
+<!--
+  cours.html : TOUS les cours du site (modifiable ici, sans toucher au code).
+  index.html charge ce fichier au démarrage et en tire les diapositives.
+
+  Chaque cours est une <section id="..."> :
+    id            lettre du monde : A O B C D E F (voir README). « At » = cours sur les types.
+                  Un id terminé par « c » (Ac, Bc…) = diapositive « contrôles de la voiture ».
+    data-titre    titre affiché
+    data-voiture  (facultatif) à présent pour les diapositives de la voiture
+    .texte        le texte du cours (HTML libre : <ul>, <code>, <b>, <table>…)
+    pre.ex        exemple de code                    pre.sortie   ce qu’il affiche
+    pre.ex2       2e exemple (facultatif)            pre.sortie2  son affichage (facultatif)
+  Dans le code des exemples, écrire &lt; &gt; &amp; pour < > &.
+  Ce fichier s’ouvre aussi seul dans un navigateur (aperçu). Le script placé à la fin sert à envoyer
+  les cours à index.html : ne pas le supprimer.
+-->
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:880px;margin:20px auto;padding:0 16px;background:#1f2530;color:#e4e7ec}section{background:#262d3a;border:1px solid #414b5c;border-radius:12px;padding:12px 24px;margin:14px 0}h2{margin:.2em 0}code{background:#ffffff1a;padding:1px 6px;border-radius:5px}pre{background:#161b23;padding:10px;border-radius:8px;overflow:auto}pre.sortie,pre.sortie2{color:#a8c9a0}</style>
+</head>
+<body>
+<main>
+
+<!-- ============ Monde 1 · Port des Instructions ============ -->
+<section id="A" class="slide" data-titre="Afficher avec print">
+<h2>Afficher avec print</h2>
+<div class="texte stxt">
+<ul><li><code>print(…)</code> affiche un résultat à l’écran.</li><li>Un <b>texte</b> s’écrit entre guillemets : <code>print("Salut")</code>.</li><li>Un <b>nombre</b> s’écrit sans guillemets : <code>print(2026)</code>.</li><li>Une instruction par ligne : chaque <code>print</code> affiche une nouvelle ligne.</li></ul>
+</div>
+<pre class="ex">print("Salut")
+print(2026)</pre>
+<pre class="sortie">Salut
+2026</pre>
+</section>
+<section id="Ac" class="slide" data-titre="Contrôles de la voiture" data-voiture>
+<h2>Contrôles de la voiture</h2>
+<div class="texte stxt">
+<ul><li><code>avancer()</code> : avance d’une case. <code>avancer(3)</code> : avance de 3 cases.</li><li><code>tourner_droite()</code> et <code>tourner_gauche()</code> : tournent sur place.</li><li><code>ramasser()</code> : prend l’étoile ⭐ de la case.</li><li><b>But :</b> finir sur le drapeau 🏁, toutes les étoiles ramassées.</li><li>Un mur ou le bord de la grille arrête la voiture : le programme échoue !</li></ul>
+</div>
+<pre class="ex">avancer(3)
+tourner_droite()
+avancer(2)</pre>
+</section>
+
+<!-- ============ Monde 1 · cours sur les types (avant les mini-jeux) ============ -->
+<section id="At" class="slide" data-titre="Les types de valeurs">
+<h2>Les types de valeurs</h2>
+<div class="texte stxt">
+<ul><li>Chaque valeur a un <b>type</b>. La fonction <code>type(…)</code> permet de le connaître.</li><li><code>int</code> : nombre <b>entier</b> → <code>15</code>, <code>-7</code></li><li><code>float</code> : nombre <b>décimal</b> (avec un point) → <code>2.5</code>, <code>3.0</code></li><li><code>str</code> : <b>texte</b>, toujours entre guillemets → <code>"bonjour"</code>, <code>"15"</code></li><li><code>bool</code> : <b>booléen</b>, seulement <code>True</code> ou <code>False</code></li><li>⚠️ <code>"15"</code> est un texte, pas un nombre ; <code>3.0</code> est un float, pas un int.</li></ul>
+</div>
+<pre class="ex">print(type(15))
+print(type(2.5))
+print(type("15"))
+print(type(True))</pre>
+<pre class="sortie">&lt;class 'int'&gt;
+&lt;class 'float'&gt;
+&lt;class 'str'&gt;
+&lt;class 'bool'&gt;</pre>
+</section>
+
+<!-- ============ Monde 2 · Atelier des opérations ============ -->
+<section id="O" class="slide" data-titre="Les opérations avec Python">
+<h2>Les opérations avec Python</h2>
+<div class="texte stxt">
+<table class="ot"><tr><th>Opération</th><th>Symbole</th><th>Exemple</th><th>Résultat</th></tr><tr><td>Addition</td><td><code>+</code></td><td><code>7 + 3</code></td><td>10</td></tr><tr><td>Soustraction</td><td><code>-</code></td><td><code>7 - 3</code></td><td>4</td></tr><tr><td>Multiplication</td><td><code>*</code></td><td><code>7 * 3</code></td><td>21</td></tr><tr><td>Division</td><td><code>/</code></td><td><code>7 / 2</code></td><td>3.5</td></tr><tr><td>Quotient entier</td><td><code>//</code></td><td><code>7 // 2</code></td><td>3</td></tr><tr><td>Reste (modulo)</td><td><code>%</code></td><td><code>7 % 2</code></td><td>1</td></tr><tr><td>Puissance</td><td><code>**</code></td><td><code>2 ** 3</code></td><td>8</td></tr></table><ul><li>Exemple : 17 = 5 × 3 + 2, donc <code>17 // 5</code> vaut 3 et <code>17 % 5</code> vaut 2.</li><li>Priorités comme en maths : <code>*</code> et <code>/</code> avant <code>+</code> et <code>-</code> ; les parenthèses passent en premier.</li></ul>
+</div>
+<pre class="ex">print(7 + 3)
+print(7 / 2)
+print(7 // 2)
+print(7 % 2)
+print(2 ** 3)
+print(2 + 3 * 4)</pre>
+<pre class="sortie">10
+3.5
+3
+1
+8
+14</pre>
+</section>
+
+<!-- ============ Monde 3 · Île des Boucles ============ -->
+<section id="B" class="slide" data-titre="Répéter avec une boucle for">
+<h2>Répéter avec une boucle for</h2>
+<div class="texte stxt">
+<ul><li><code>for i in range(3):</code> répète 3 fois (i vaut 0, 1, 2).</li><li><code>range(1, 6)</code> donne 1, 2, 3, 4, 5 (le 6 est exclu).</li><li><code>range(2, 11, 2)</code> avance de 2 en 2 ; <code>range(5, 0, -1)</code> compte à l’envers.</li><li><b>Indentation</b> : les instructions répétées sont décalées vers la droite (un alinéa). Le site le fait <b>automatiquement</b> quand tu appuies sur Entrée après un « : ».</li></ul>
+</div>
+<pre class="ex">for i in range(3):
+    print("Ho")
+for i in range(1, 4):
+    print(i)</pre>
+<pre class="sortie">Ho
+Ho
+Ho
+1
+2
+3</pre>
+</section>
+<section id="Bc" class="slide" data-titre="Contrôles de la voiture : répéter" data-voiture>
+<h2>Contrôles de la voiture : répéter</h2>
+<div class="texte stxt">
+<ul><li>Rappel : <code>avancer()</code>, <code>avancer(k)</code>, <code>tourner_droite()</code>, <code>tourner_gauche()</code>, <code>ramasser()</code>.</li><li>Une boucle évite de recopier la même ligne : <code>for i in range(7): avancer()</code> fait 7 pas.</li><li>Elle devient indispensable quand on répète <b>plusieurs</b> instructions (avancer, tourner, ramasser…).</li><li>Dans cette série, la boucle <code>for</code> est obligatoire.</li></ul>
+</div>
+<pre class="ex">for i in range(2):
+    avancer()
+    tourner_droite()
+    avancer()
+    tourner_gauche()</pre>
+</section>
+
+<!-- ============ Monde 4 · Phare des Variables ============ -->
+<section id="C" class="slide" data-titre="Les variables">
+<h2>Les variables</h2>
+<div class="texte stxt">
+<ul><li>Une variable est une <b>boîte</b> qui garde une valeur : <code>age = 15</code>.</li><li>On l’utilise : <code>print(age + 1)</code> ; on la modifie : <code>age = age + 1</code>.</li><li>Une variable peut servir de <b>total</b> : <code>total = total + i</code>.</li><li>Le nom ne contient ni espace ni accent.</li></ul><p><b>Les types de variables</b> (Python reconnaît le type tout seul) :</p><table class="ot"><tr><th>Type</th><th>Nom</th><th>Exemple</th><th>Sert à</th></tr><tr><td><code>int</code></td><td>entier</td><td><code>42</code></td><td>nombres entiers</td></tr><tr><td><code>float</code></td><td>décimal</td><td><code>3.14</code></td><td>nombres à virgule (avec un point)</td></tr><tr><td><code>str</code></td><td>texte</td><td><code>"Salut"</code></td><td>texte entre guillemets</td></tr><tr><td><code>bool</code></td><td>booléen</td><td><code>True</code> / <code>False</code></td><td>vrai ou faux</td></tr></table>
+</div>
+<pre class="ex">age = 15
+age = age + 1
+print(age)
+
+total = 0
+for i in range(1, 4):
+    total = total + i
+print(total)</pre>
+<pre class="sortie">16
+6</pre>
+<pre class="ex2">n = 7
+x = 3.5
+t = "Salut"
+ok = True
+print(n + 1, x * 2, t, not ok)</pre>
+<pre class="sortie2">8 7.0 Salut False</pre>
+</section>
+
+<!-- ============ Monde 5 · Volcan des Fonctions ============ -->
+<section id="D" class="slide" data-titre="Les fonctions">
+<h2>Les fonctions</h2>
+<div class="texte stxt">
+<ul><li>Une fonction Python est un <b>bloc de code réutilisable, nommé, qui accomplit une tâche précise</b>. Bien maîtrisées, les fonctions rendent votre code plus lisible et plus court.</li><li><b>Syntaxe</b> : on déclare une fonction avec le mot-clé <code>def</code>, suivi du nom, de parenthèses et de deux-points. Le corps est <b>indenté</b>.</li><li>Les <b>paramètres</b> se placent entre les parenthèses ; <code>return</code> <b>renvoie</b> le résultat.</li><li>On <b>appelle</b> ensuite la fonction par son nom : <code>double(5)</code>.</li><li>Ici, le site teste ta fonction avec plusieurs valeurs.</li></ul>
+</div>
+<pre class="ex">def double(x):
+    return 2 * x
+
+print(double(5))</pre>
+<pre class="sortie">10</pre>
+</section>
+<section id="Dc" class="slide" data-titre="Contrôles de la voiture : fonctions" data-voiture>
+<h2>Contrôles de la voiture : fonctions</h2>
+<div class="texte stxt">
+<ul><li>Une fonction peut <b>ne rien renvoyer</b> : elle exécute simplement des instructions.</li><li><b>Définir</b> une fonction (<code>def</code>) ne fait rien tout seul : il faut ensuite l’<b>appeler</b> en écrivant son nom avec des parenthèses, par exemple <code>virage()</code>.</li><li>On l’appelle autant de fois qu’on veut, au même niveau que le reste du programme (sans décalage).</li></ul>
+</div>
+<pre class="ex">def virage():
+    avancer(2)
+    tourner_droite()
+
+virage()
+virage()</pre>
+</section>
+
+<!-- ============ Monde 6 · Archipel des Conditions ============ -->
+<section id="E" class="slide" data-titre="Les conditions : if / elif / else">
+<h2>Les conditions : if / elif / else</h2>
+<div class="texte stxt">
+<ul><li><code>if condition:</code> exécute le bloc <b>décalé</b> seulement si la condition est vraie.</li><li><code>elif autre_condition:</code> teste un autre cas si le précédent est faux.</li><li><code>else:</code> couvre tous les autres cas (pas de condition).</li><li>Chaque ligne <code>if</code>, <code>elif</code>, <code>else</code> se termine par <b>deux-points</b> et le bloc qui suit est indenté.</li><li>Python teste dans l’ordre et s’arrête au premier cas vrai.</li><li>Comparaisons : <code>== != &lt; &gt; &lt;= &gt;=</code> ; combine avec <code>and</code>, <code>or</code>. Attention : <code>==</code> compare, <code>=</code> range une valeur.</li><li>Dans une fonction, mets un <code>return</code> dans chaque cas.</li></ul>
+</div>
+<pre class="ex">x = 15
+if x &gt;= 18:
+    print("majeur")
+elif x &gt; 10:
+    print("ado")
+else:
+    print("enfant")</pre>
+<pre class="sortie">ado</pre>
+<pre class="ex2">def categorie(age):
+    if age &lt; 12:
+        return "enfant"
+    elif age &lt; 18:
+        return "ado"
+    else:
+        return "adulte"
+
+print(categorie(15))</pre>
+<pre class="sortie2">ado</pre>
+</section>
+<section id="Ec" class="slide" data-titre="Contrôles de la voiture : capteurs" data-voiture>
+<h2>Contrôles de la voiture : capteurs</h2>
+<div class="texte stxt">
+<ul><li><code>devant_libre()</code>, <code>sur_etoile()</code> et <code>sur_drapeau()</code> répondent par <code>True</code> ou <code>False</code>.</li><li>On les utilise dans un <code>if</code> pour que la voiture s’adapte au décor.</li></ul>
+</div>
+<pre class="ex">if devant_libre():
+    avancer()
+else:
+    tourner_droite()</pre>
+</section>
+
+<!-- ============ Monde 7 · Grotte du While ============ -->
+<section id="F" class="slide" data-titre="La boucle while">
+<h2>La boucle while</h2>
+<div class="texte stxt">
+<ul><li><code>while condition:</code> répète <b>tant que</b> la condition est vraie.</li><li>Il faut modifier la variable dans la boucle, sinon elle ne s’arrête jamais !</li><li>Utile quand on ne sait pas à l’avance combien de fois répéter.</li></ul>
+</div>
+<pre class="ex">n = 3
+while n &gt; 0:
+    print(n)
+    n = n - 1</pre>
+<pre class="sortie">3
+2
+1</pre>
+</section>
+<section id="Fc" class="slide" data-titre="Contrôles de la voiture : while et capteurs" data-voiture>
+<h2>Contrôles de la voiture : while et capteurs</h2>
+<div class="texte stxt">
+<ul><li><code>devant_libre()</code> : <b>True</b> si la case devant la voiture n’est pas un mur.</li><li><code>sur_etoile()</code> : <b>True</b> s’il y a une étoile sur la case où se trouve la voiture ; on peut alors faire <code>ramasser()</code>.</li><li><code>sur_drapeau()</code> : <b>True</b> sur la case d’arrivée.</li><li><code>while</code> répète tant que la condition est vraie : la voiture roule sans qu’on connaisse la longueur du chemin.</li></ul>
+</div>
+<pre class="ex">while devant_libre():
+    avancer()
+    if sur_etoile():
+        ramasser()</pre>
+<pre class="ex2">while not sur_drapeau():
+    if devant_libre():
+        avancer()
+    else:
+        tourner_droite()</pre>
+</section>
+</main>
+<script>
+/* Envoie le contenu de ce fichier à index.html qui l'a ouvert dans un cadre caché.
+   Fonctionne aussi en local (double-clic), sans serveur. Ne pas supprimer. */
+if(parent!==window)parent.postMessage({coursHTML:document.documentElement.outerHTML,cle:location.hash.slice(1)},'*');
+</script>
+</body>
+</html>

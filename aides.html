@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>L’Appel du Code – Coups de pouce et codes à trous</title>
+<!--
+  aides.html : les COUPS DE POUCE de chaque niveau, avec leur CODE À TROUS.
+  index.html charge ce fichier au démarrage. Pour modifier ou ajouter une aide, éditer ou ajouter une <section>.
+
+  <section id="B4">          id = numéro du niveau : lettre du monde (A O B C D E F) + numéro (1 à 10 ; 11 à 13 = bonus)
+    <p class="aide">…</p>      le conseil affiché à l'élève après plusieurs échecs (texte simple, pas de HTML)
+    <pre class="trous">…</pre> (facultatif) le code à trous proposé ; les trous s'écrivent ___
+  </section>
+  Dans le texte et dans le code, écrire &lt; &gt; &amp; pour < > &. Un niveau sans section n'a pas de coup de pouce.
+  Ce fichier s'ouvre aussi seul dans un navigateur (aperçu).
+-->
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:820px;margin:20px auto;padding:0 16px}section{border:1px solid #bbb;border-radius:8px;margin:8px 0;padding:6px 12px}section::before{content:attr(id);font-weight:700}pre{background:#f1f1f1;padding:8px;border-radius:6px}</style>
+</head>
+<body>
+<main>
+
+<!-- ============ Monde 1 · Port des Instructions ============ -->
+<section id="A1">
+<p class="aide">Une seule instruction : avancer().</p>
+</section>
+<section id="A2">
+<p class="aide">avancer(3) fait avancer de 3 cases d’un coup.</p>
+</section>
+<section id="A3">
+<p class="aide">avancer(2), tourner_droite(), puis avancer(2).</p>
+</section>
+<section id="A4">
+<p class="aide">Le texte va entre guillemets.</p>
+<pre class="trous">print("___")</pre>
+</section>
+<section id="A5">
+<p class="aide">Un nombre s’écrit sans guillemets.</p>
+<pre class="trous">print(___)</pre>
+</section>
+<section id="A6">
+<p class="aide">Deux print, un par ligne.</p>
+<pre class="trous">print("Salut")
+print("___")</pre>
+</section>
+<section id="A7">
+<p class="aide">Mets 7 + 3 entre guillemets : Python l’affiche alors comme un texte.</p>
+<pre class="trous">print("___")</pre>
+</section>
+<section id="A8">
+<p class="aide">Trois print, un par ligne, chaque mot entre guillemets.</p>
+</section>
+<section id="A9">
+<p class="aide">Sépare les éléments par des virgules : le texte entre guillemets, le nombre sans.</p>
+<pre class="trous">print("J’ai", ___, "ans")</pre>
+</section>
+<section id="A14">
+<p class="aide">avancer(3), tourner_droite(), avancer(2), tourner_gauche(), avancer(2).</p>
+</section>
+<section id="A15">
+<p class="aide">Avance de 1, à droite, avance de 1, à gauche, avance de 2, à gauche, avance de 1, à droite, avance de 2, à droite, avance de 2.</p>
+</section>
+<section id="A16">
+<p class="aide">Quatre print, chaque texte entre guillemets.</p>
+</section>
+<section id="A17">
+<p class="aide">Quatre print : *, **, *** puis ****.</p>
+</section>
+<section id="A18">
+<p class="aide">Avance de 2, à droite, avance de 2, à gauche, avance de 2, à droite, avance de 1, à gauche, avance de 1.</p>
+</section>
+
+<!-- ============ Monde 2 · Atelier des opérations ============ -->
+<section id="O1">
+<p class="aide">Un calcul s’écrit sans guillemets : print(8 + 5).</p>
+</section>
+<section id="O2">
+<p class="aide">Additionne les trois nombres avec + dans un seul print.</p>
+</section>
+<section id="O3">
+<p class="aide">La différence s’écrit avec le signe -.</p>
+</section>
+<section id="O4">
+<p class="aide">Le produit s’écrit avec le signe *.</p>
+</section>
+<section id="O5">
+<p class="aide">Les nombres décimaux s’écrivent avec un point : 1.5.</p>
+</section>
+<section id="O6">
+<p class="aide">La division s’écrit avec le signe / (le résultat est décimal).</p>
+</section>
+<section id="O7">
+<p class="aide">La multiplication passe avant l’addition. Pour changer l’ordre des calculs, utilise des parenthèses.</p>
+<pre class="trous">print(2 + 3 * 4)
+print((___) * 4)</pre>
+</section>
+<section id="O8">
+<p class="aide">Le carré de 13, c’est 13 * 13 ou 13 ** 2.</p>
+</section>
+<section id="O9">
+<p class="aide">La puissance s’écrit avec ** : 3 ** 2 vaut 9.</p>
+</section>
+<section id="O10">
+<p class="aide">Le quotient entier s’écrit avec // et le reste avec %.</p>
+<pre class="trous">print(47 ___ 5)
+print(47 ___ 5)</pre>
+</section>
+<section id="O11">
+<p class="aide">Le dernier chiffre d’un nombre est le reste de sa division par 10.</p>
+</section>
+<section id="O12">
+<p class="aide">Additionne les 4 notes entre parenthèses, puis divise par 4.</p>
+<pre class="trous">print((12 + ___ + ___ + ___) / 4)</pre>
+</section>
+<section id="O13">
+<p class="aide">Les heures entières : 135 // 60. Les minutes restantes : 135 % 60.</p>
+<pre class="trous">print(135 ___ 60)
+print(135 ___ 60)</pre>
+</section>
+
+<!-- ============ Monde 3 · Île des Boucles ============ -->
+<section id="B1">
+<p class="aide">L’instruction répétée doit être décalée de 4 espaces.</p>
+<pre class="trous">for i in range(3):
+    ___</pre>
+</section>
+<section id="B2">
+<p class="aide">Le couloir fait 7 cases. for i in range(7): répète l’instruction décalée qui suit.</p>
+<pre class="trous">for i in range(___):
+    avancer()</pre>
+</section>
+<section id="B3">
+<p class="aide">Le motif « avancer, tourner à droite, avancer, tourner à gauche » se répète 2 fois, puis il reste un dernier pas.</p>
+<pre class="trous">for i in range(2):
+    avancer()
+    ___
+    avancer()
+    ___
+avancer()</pre>
+</section>
+<section id="B4">
+<p class="aide">À chaque tour, affiche la variable i.</p>
+<pre class="trous">for i in range(4):
+    print(___)</pre>
+</section>
+<section id="B5">
+<p class="aide">À chaque case : avancer puis ramasser. Il y a 6 cases à parcourir.</p>
+<pre class="trous">for i in range(___):
+    ___
+    ramasser()</pre>
+</section>
+<section id="B6">
+<p class="aide">Dans la boucle, deux print : un pour Bip, un pour Bop.</p>
+<pre class="trous">for i in range(___):
+    print("Bip")
+    print(___)</pre>
+</section>
+<section id="B7">
+<p class="aide">for i in range(3): répète 3 fois ; l’instruction répétée doit être décalée.</p>
+<pre class="trous">for i in range(3):
+    print(___)</pre>
+</section>
+<section id="B8">
+<p class="aide">range(1, 6) donne les nombres de 1 à 5. Affiche la variable i.</p>
+<pre class="trous">for i in range(1, ___):
+    print(___)</pre>
+</section>
+<section id="B9">
+<p class="aide">Les multiples de 3 sont 3×1, 3×2, … 3×10. Affiche 3 * i pour i de 1 à 10.</p>
+<pre class="trous">for i in range(1, ___):
+    print(3 * i)</pre>
+</section>
+<section id="B10">
+<p class="aide">range(début, fin, pas) : commence à 2, s’arrête avant 21, avance de 2 en 2.</p>
+<pre class="trous">for i in range(2, ___, ___):
+    print(i)</pre>
+</section>
+<section id="B11">
+<p class="aide">Le carré de i s’écrit i * i (ou i ** 2). i va de 1 à 5.</p>
+</section>
+<section id="B12">
+<p class="aide">À chaque tour, affiche i étoiles avec "*" * i. i va de 1 à 4.</p>
+</section>
+<section id="B13">
+<p class="aide">Pars de p = 1 et multiplie p par chaque i de 1 à 6. Affiche p après la boucle.</p>
+<pre class="trous">p = 1
+for i in range(1, ___):
+    p = p * ___
+print(p)</pre>
+</section>
+
+<!-- ============ Monde 4 · Phare des Variables ============ -->
+<section id="C1">
+<p class="aide">Une variable se crée avec = : age = 15. Puis affiche-la avec print(age).</p>
+<pre class="trous">age = ___
+print(___)</pre>
+</section>
+<section id="C2">
+<p class="aide">Le double de n : n * 2.</p>
+<pre class="trous">print(n * ___)</pre>
+</section>
+<section id="C3">
+<p class="aide">Multiplie les deux variables et affiche le résultat : a * b.</p>
+</section>
+<section id="C4">
+<p class="aide">Crée une variable score égale à 10, puis remplace-la par score + 5, et affiche-la.</p>
+<pre class="trous">score = 10
+score = ___ + 5
+print(score)</pre>
+</section>
+<section id="C5">
+<p class="aide">Périmètre d’un carré = 4 × côté.</p>
+<pre class="trous">print(4 * ___)</pre>
+</section>
+<section id="C6">
+<p class="aide">Pour échanger deux valeurs, il faut utiliser une autre variable pour garder temporairement l’une des deux valeurs.</p>
+<pre class="trous">t = ___
+a = ___
+b = ___</pre>
+</section>
+<section id="C7">
+<p class="aide">Suis le programme de calcul : × 9, ÷ 5, + 32, en partant de c.</p>
+<pre class="trous">print(c * ___ / ___ + ___)</pre>
+</section>
+<section id="C8">
+<p class="aide">La remise vaut prix * 25 / 100. Le prix final est prix moins la remise.</p>
+<pre class="trous">remise = prix * ___ / 100
+print(prix - ___)</pre>
+</section>
+<section id="C9">
+<p class="aide">1 heure = 3600 secondes. Les heures : s // 3600. Avec le reste (s % 3600), les minutes se calculent avec // 60 et les secondes avec % 60.</p>
+<pre class="trous">h = s // 3600
+reste = s % 3600
+m = reste // ___
+sec = reste % ___
+print(h, m, sec)</pre>
+</section>
+<section id="C10">
+<p class="aide">Une variable total sert d’accumulateur : à chaque tour, ajoute i. Affiche total après la boucle.</p>
+<pre class="trous">total = 0
+for i in range(1, 11):
+    total = total + ___
+print(total)</pre>
+</section>
+<section id="C11">
+<p class="aide">Avec n = 482 : n // 100 donne les centaines, (n // 10) % 10 les dizaines, n % 10 les unités.</p>
+<pre class="trous">print(n // ___)
+print((n // ___) % 10)
+print(n % ___)</pre>
+</section>
+<section id="C12">
+<p class="aide">Multiplie chaque note par son coefficient, additionne, puis divise par la somme des coefficients (2 + 3).</p>
+<pre class="trous">print((12 * ___ + 15 * ___) / ___)</pre>
+</section>
+<section id="C13">
+<p class="aide">Dans print, sépare les éléments par des virgules.</p>
+<pre class="trous">print("Bonjour", ___, "!")</pre>
+</section>
+
+<!-- ============ Monde 5 · Volcan des Fonctions ============ -->
+<section id="D1">
+<p class="aide">return renvoie le résultat : ici 2 * x.</p>
+<pre class="trous">def double(x):
+    return 2 * ___</pre>
+</section>
+<section id="D2">
+<p class="aide">Une fonction renvoie un résultat avec return. Le carré de x : x * x.</p>
+<pre class="trous">def carre(x):
+    return ___ * ___</pre>
+</section>
+<section id="D3">
+<p class="aide">Le périmètre d’un carré vaut 4 × c.</p>
+<pre class="trous">def perimetre(c):
+    return ___</pre>
+</section>
+<section id="D4">
+<p class="aide">Aire d’un rectangle = largeur × longueur, avec deux paramètres l et L.</p>
+<pre class="trous">def aire(l, L):
+    return ___</pre>
+</section>
+<section id="D5">
+<p class="aide">Remplace x par le paramètre dans 3x + 2 : 3 * x + 2.</p>
+</section>
+<section id="D6">
+<p class="aide">x² s’écrit x * x ou x ** 2.</p>
+<pre class="trous">def g(x):
+    return x ** 2 - ___</pre>
+</section>
+<section id="D7">
+<p class="aide">La moyenne de deux nombres : leur somme divisée par 2.</p>
+<pre class="trous">def moyenne(a, b):
+    return (___ + ___) / 2</pre>
+</section>
+<section id="D8">
+<p class="aide">coin() contient les instructions d’un coin : avancer de 2, ramasser, tourner à droite. Après sa définition, appelle-la 3 fois, puis avance.</p>
+<pre class="trous">def coin():
+    avancer(2)
+    ___
+    tourner_droite()
+coin()
+coin()
+___
+avancer()</pre>
+</section>
+<section id="D9">
+<p class="aide">Le dernier chiffre d’un nombre est le reste de sa division par 10.</p>
+<pre class="trous">def dernier_chiffre(n):
+    return n ___ 10</pre>
+</section>
+<section id="D10">
+<p class="aide">Le coefficient directeur est (y_B − y_A) / (x_B − x_A).</p>
+<pre class="trous">def coeff_directeur(x_A, y_A, x_B, y_B):
+    return (___ - y_A) / (___ - x_A)</pre>
+</section>
+<section id="D11">
+<p class="aide">Une marche = avancer, tourner à droite, avancer, tourner à gauche. Appelle marche() 3 fois dans une boucle, puis avance.</p>
+<pre class="trous">def marche():
+    avancer()
+    ___
+    avancer()
+    ___
+for i in range(3):
+    ___
+avancer()</pre>
+</section>
+<section id="D12">
+<p class="aide">La taxe vaut prix * taux / 100. Le prix TTC = prix + taxe.</p>
+</section>
+<section id="D13">
+<p class="aide">Le volume d’un pavé droit = a × b × c.</p>
+</section>
+
+<!-- ============ Monde 6 · Archipel des Conditions ============ -->
+<section id="E1">
+<p class="aide">Si age &gt;= 18, renvoie True. Sinon, renvoie False (else).</p>
+<pre class="trous">def est_majeur(age):
+    if age &gt;= 18:
+        return ___
+    else:
+        return ___</pre>
+</section>
+<section id="E2">
+<p class="aide">Dans le else, renvoie False.</p>
+<pre class="trous">def est_positif(x):
+    if x &gt; 0:
+        return True
+    else:
+        return ___</pre>
+</section>
+<section id="E3">
+<p class="aide">n est pair si le reste de sa division par 2 vaut 0 : n % 2 == 0.</p>
+<pre class="trous">def parite(n):
+    if n % 2 == ___:
+        return "pair"
+    else:
+        return ___</pre>
+</section>
+<section id="E4">
+<p class="aide">Trois cas : if x &gt; 0, elif x &lt; 0, else.</p>
+<pre class="trous">def signe(x):
+    if x &gt; 0:
+        return "positif"
+    elif ___:
+        return "negatif"
+    else:
+        return ___</pre>
+</section>
+<section id="E5">
+<p class="aide">Si a &gt; b, renvoie a, sinon renvoie b.</p>
+<pre class="trous">def plus_grand(a, b):
+    if a &gt; b:
+        return ___
+    else:
+        return ___</pre>
+</section>
+<section id="E6">
+<p class="aide">Si x est négatif, renvoie son opposé (-x), sinon renvoie x.</p>
+<pre class="trous">def val_abs(x):
+    if x &lt; 0:
+        return ___
+    else:
+        return x</pre>
+</section>
+<section id="E7">
+<p class="aide">Dans la boucle for, teste devant_libre() : si c’est vrai, avance ; sinon, tourne à droite.</p>
+<pre class="trous">for i in range(8):
+    if devant_libre():
+        ___
+    else:
+        ___</pre>
+</section>
+<section id="E8">
+<p class="aide">Teste les âges du plus petit au plus grand : if age &lt; 12, elif age &lt; 60, else.</p>
+<pre class="trous">def tarif(age):
+    if age &lt; 12:
+        return 5
+    elif ___:
+        return 10
+    else:
+        return ___</pre>
+</section>
+<section id="E9">
+<p class="aide">Teste du plus haut au plus bas : if note &gt;= 16, puis elif note &gt;= 12, elif note &gt;= 10, else.</p>
+</section>
+<section id="E10">
+<p class="aide">Une année est bissextile si elle est divisible par 4 mais pas par 100, ou si elle est divisible par 400. a % 4 == 0 teste la divisibilité par 4.</p>
+<pre class="trous">def est_bissextile(a):
+    return (a % ___ == 0 and a % ___ != 0) or a % ___ == 0</pre>
+</section>
+<section id="E11">
+<p class="aide">Teste d’abord « multiple de 3 ET de 5 » (n % 15 == 0), puis 3, puis 5.</p>
+</section>
+<section id="E12">
+<p class="aide">Compare chaque côté à la somme des deux autres avec &lt;, et combine avec and.</p>
+<pre class="trous">def triangle(a, b, c):
+    return a &lt; b + c and ___ and ___</pre>
+</section>
+<section id="E13">
+<p class="aide">Le point est sur la droite si y est égal à 2 * x + 1. Compare avec ==.</p>
+<pre class="trous">def sur_droite(x, y):
+    return y == ___</pre>
+</section>
+
+<!-- ============ Monde 7 · Grotte du While ============ -->
+<section id="F1">
+<p class="aide">Dans la boucle : affiche n, puis augmente n de 1.</p>
+<pre class="trous">n = 0
+while n &lt; 3:
+    print(n)
+    n = n + ___</pre>
+</section>
+<section id="F2">
+<p class="aide">Tant que n &gt; 0 : affiche n puis diminue n de 1. Après la boucle, affiche Partez !</p>
+<pre class="trous">n = 3
+while n &gt; 0:
+    print(n)
+    n = n - ___
+print(___)</pre>
+</section>
+<section id="F3">
+<p class="aide">Pars de n = 1 : tant que n &lt;= 5, affiche n puis augmente-le de 1.</p>
+</section>
+<section id="F4">
+<p class="aide">Pars de n = 0. Tant que n &lt;= 10 : affiche n puis ajoute 2.</p>
+<pre class="trous">n = 0
+while n &lt;= ___:
+    print(n)
+    n = n + ___</pre>
+</section>
+<section id="F5">
+<p class="aide">Une boucle while avec devant_libre() comme condition.</p>
+<pre class="trous">while ___:
+    avancer()</pre>
+</section>
+<section id="F6">
+<p class="aide">Tant que devant_libre() est vrai, avance ; si sur_etoile() est vrai, ramasse.</p>
+<pre class="trous">while devant_libre():
+    avancer()
+    if ___:
+        ramasser()</pre>
+</section>
+<section id="F7">
+<p class="aide">Tant que n &lt; 100 : affiche n puis double-le (n = n * 2).</p>
+<pre class="trous">n = 1
+while n &lt; ___:
+    print(n)
+    n = n * ___</pre>
+</section>
+<section id="F8">
+<p class="aide">Tant que la voiture n’est pas sur le drapeau : elle avance ; si elle est sur une étoile, elle la ramasse puis tourne à droite.</p>
+<pre class="trous">while not ___:
+    avancer()
+    if ___:
+        ramasser()
+        ___</pre>
+</section>
+<section id="F9">
+<p class="aide">Utilise deux variables : i qui parcourt 1, 2, 3… et total qui s’accumule. Tant que i &lt;= n : ajoute i à total puis augmente i.</p>
+<pre class="trous">def somme_jusqua(n):
+    total = 0
+    i = 1
+    while i &lt;= ___:
+        total = total + ___
+        i = i + ___
+    return total</pre>
+</section>
+<section id="F10">
+<p class="aide">Pars de n = 1 et augmente n tant que n * n ne dépasse pas k. Renvoie n à la fin.</p>
+<pre class="trous">def premier_depassement(k):
+    n = 1
+    while n * n &lt;= ___:
+        n = n + ___
+    return n</pre>
+</section>
+<section id="F11">
+<p class="aide">Tant que pas sur le drapeau : ramasse si étoile, puis avance si la voie est libre, sinon tourne à droite.</p>
+<pre class="trous">while not sur_drapeau():
+    if ___:
+        ramasser()
+    if devant_libre():
+        avancer()
+    else:
+        ___</pre>
+</section>
+<section id="F12">
+<p class="aide">Euclide : tant que b != 0, remplace (a, b) par (b, a % b). Le PGCD est a.</p>
+<pre class="trous">def pgcd(a, b):
+    while b != 0:
+        a, b = b, ___
+    return ___</pre>
+</section>
+<section id="F13">
+<p class="aide">Compte les étapes : tant que n != 1, si n est pair n = n // 2, sinon n = 3 * n + 1.</p>
+<pre class="trous">def syracuse(n):
+    etapes = 0
+    while n != 1:
+        if n % 2 == 0:
+            n = ___
+        else:
+            n = ___
+        etapes = etapes + 1
+    return etapes</pre>
+</section>
+</main>
+<script>
+/* Envoie le contenu de ce fichier à index.html qui l'a ouvert dans un cadre caché.
+   Fonctionne aussi en local (double-clic), sans serveur. Ne pas supprimer. */
+if(parent!==window)parent.postMessage({coursHTML:document.documentElement.outerHTML,cle:location.hash.slice(1)},'*');
+</script>
+</body>
+</html>
