@@ -1,0 +1,39 @@
+/* =====================================================================
+   ambiance.css : décor animé d'arrière-plan (une scène par monde, générée par js/ambiance.js).
+   Tout est lent et doux (pas de clignotement rapide) ; figé si l'appareil demande « réduire les animations ».
+   ===================================================================== */
+header,main,#tabs,.cr{position:relative;z-index:1}
+#amb{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--acc2)}
+#amb>*{position:absolute;opacity:var(--o,.3)}
+#amb svg{display:block;width:100%;height:100%;overflow:visible}
+#amb .fl{fill:currentColor}#amb .st{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#amb .ac{color:var(--acc)}
+@keyframes cross{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
+@keyframes crossr{from{transform:translateX(130vw)}to{transform:translateX(-30vw)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(8px) rotate(2deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes rise{from{transform:translateY(8vh)}to{transform:translateY(-120vh)}}
+@keyframes fall{from{transform:translateY(-10vh) rotate(0)}to{transform:translateY(115vh) rotate(300deg)}}
+@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(30px)}}
+@keyframes twinkle{0%,100%{opacity:.1;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes flicker{0%,100%{opacity:.6}30%{opacity:.95}55%{opacity:.55}80%{opacity:.85}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+@keyframes wag{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.3)}}
+@keyframes ember{0%{transform:translate(0,0) scale(1);opacity:0}12%{opacity:1}100%{transform:translate(var(--dx,30px),-70vh) scale(.3);opacity:0}}
+@keyframes smoke{0%{transform:translateY(0) scale(.6);opacity:0}30%{opacity:.35}100%{transform:translateY(-55vh) scale(2.4);opacity:0}}
+@keyframes ray{0%,100%{opacity:.15;transform:skewX(-18deg) translateX(0)}50%{opacity:.6;transform:skewX(-18deg) translateX(40px)}}
+@keyframes glowp{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes beam{0%,100%{transform:rotate(-12deg);opacity:.2}50%{transform:rotate(9deg);opacity:.75}}
+@keyframes flow{to{stroke-dashoffset:-72}}
+@keyframes write{0%{stroke-dashoffset:3000;fill-opacity:0;opacity:1}45%{stroke-dashoffset:0;fill-opacity:0}60%{fill-opacity:.9}88%{stroke-dashoffset:0;fill-opacity:.9;opacity:1}100%{stroke-dashoffset:0;fill-opacity:0;opacity:0}}
+@keyframes wings{0%,100%{transform:rotate(-28deg)}50%{transform:rotate(22deg)}}
+@keyframes wingsr{0%,100%{transform:rotate(28deg)}50%{transform:rotate(-22deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14,.9)}}
+@keyframes wander{0%{transform:translate(0,0)}20%{transform:translate(8vw,-6vh)}45%{transform:translate(14vw,4vh)}70%{transform:translate(4vw,10vh)}100%{transform:translate(0,0)}}
+@keyframes aurora{0%,100%{transform:translateX(-6vw) skewX(-10deg) scaleY(1)}50%{transform:translateX(8vw) skewX(12deg) scaleY(1.25)}}
+@keyframes turn{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.15)}}
+@keyframes bloom{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes beamsway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}

@@ -1,0 +1,70 @@
+/* =====================================================================
+   worlds.css : une direction artistique (DA) par monde.
+   Pour modifier un monde, éditer uniquement son bloc ci-dessous :
+     --bg / --bg2   fond de page / fond de l'en-tête
+     --card / --card2 fonds des cartes / des boutons
+     --acc          couleur d'accent (boutons, niveaux, traits)
+     --acc2         couleur des titres (texte clair)
+     --on           couleur du texte posé sur --acc
+     --bd           bordures
+     --fd, --fz     police des titres et facteur de taille (--fz)
+   Le monde est appliqué par [data-w] sur <body> (page d'un niveau)
+   et sur chaque carte de monde de l'accueil. Les polices viennent de fonts.css.
+   ===================================================================== */
+
+/* Monde 1 · Port des Instructions : carnet de bord, bleu marine et sable */
+[data-w="A"]{--bg:#1a2736;--bg2:#142030;--card:#223347;--card2:#2c405a;--bd:#38526e;--acc:#d8c79d;--acc2:#eadfc2;--on:#1a2736;
+  --deco:linear-gradient(180deg,rgba(255,255,255,.04),transparent 35%,rgba(0,0,0,.28)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36'%3E%3Cpath d='M0 18 Q30 6 60 18 T120 18' fill='none' stroke='rgba(216,199,157,.13)' stroke-width='1.6'/%3E%3C/svg%3E") 0 0/120px 36px repeat;
+  --fd:"Libre Baskerville",Georgia,serif;--fz:.88}
+[data-w="A"] .zi{border-radius:50%}
+[data-w="A"] .box h3{border-bottom:3px double var(--bd);padding-bottom:6px}
+
+/* Monde 2 · Atelier des opérations : ardoise d'école, vert profond et craie */
+[data-w="O"]{--bg:#1f3a33;--bg2:#182e28;--card:#29483f;--card2:#33574c;--bd:#476b5d;--acc:#d9e6cf;--acc2:#f0eee2;--on:#1d3a32;
+  --deco:radial-gradient(ellipse 45% 22% at 18% 28%,rgba(255,255,255,.09),transparent),radial-gradient(ellipse 40% 18% at 78% 72%,rgba(255,255,255,.07),transparent),radial-gradient(ellipse 60% 30% at 50% 100%,rgba(255,255,255,.05),transparent),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='rgba(240,238,226,.16)'%3E%3Ccircle cx='20' cy='30' r='1.4'/%3E%3Ccircle cx='90' cy='70' r='1'/%3E%3Ccircle cx='160' cy='20' r='1.6'/%3E%3Ccircle cx='200' cy='120' r='1.2'/%3E%3Ccircle cx='60' cy='150' r='1.5'/%3E%3Ccircle cx='130' cy='190' r='1'/%3E%3Ccircle cx='30' cy='205' r='1.3'/%3E%3C/g%3E%3Cpath d='M10 100 H70 M120 140 H200' stroke='rgba(240,238,226,.07)' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") 0 0/220px 220px repeat;
+  --fd:"Patrick Hand","Comic Sans MS",cursive;--fz:1.15}
+[data-w="O"] .zi{border-radius:10px;border-style:dashed}
+[data-w="O"] .mission{border-left-style:dashed}
+[data-w="O"] .box h3{border-bottom:2px dashed var(--bd);padding-bottom:4px}
+
+/* Monde 3 · Île des Boucles : phare en bord de mer, bleu ardoise, blanc cassé, rouge brique */
+[data-w="B"]{--bg:#2b3544;--bg2:#232b38;--card:#354255;--card2:#41506a;--bd:#51617b;--acc:#d97c68;--acc2:#efe9dc;--on:#2b1713;
+  --deco:conic-gradient(from 195deg at 100% 0%,rgba(239,233,220,.20),transparent 28deg),repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 30px),linear-gradient(180deg,transparent 55%,rgba(0,0,0,.25));
+  --fd:"Josefin Sans","Trebuchet MS",sans-serif;--fz:1.05}
+[data-w="B"] .zi{border-radius:18px}
+[data-w="B"] .box{border-top:4px solid var(--acc)}
+
+/* Monde 4 · Phare des Variables : bibliothèque, bordeaux, laiton et parchemin */
+[data-w="C"]{--bg:#2e2026;--bg2:#261a1f;--card:#3b2a32;--card2:#4a353f;--bd:#5f4552;--acc:#c9a45c;--acc2:#ecdcb8;--on:#2a1a10;
+  --deco:radial-gradient(ellipse at 50% 40%,transparent 45%,rgba(0,0,0,.35)),repeating-linear-gradient(0deg,rgba(201,164,92,.28) 0 3px,transparent 3px 190px),repeating-linear-gradient(90deg,rgba(0,0,0,.20) 0 11px,transparent 11px 34px),repeating-linear-gradient(90deg,rgba(201,164,92,.09) 0 2px,transparent 2px 17px);
+  --fd:"Cormorant Garamond",Georgia,serif;--fz:1.12}
+[data-w="C"] .zi{border-radius:50% 50% 8px 8px}
+[data-w="C"] .box{border-color:var(--acc)}
+
+/* Monde 5 · Volcan des Fonctions : anthracite chaud, rouille et braise discrète */
+[data-w="D"]{--bg:#2a2625;--bg2:#211e1d;--card:#35302e;--card2:#413a37;--bd:#554c47;--acc:#d27a50;--acc2:#ebb592;--on:#1d1410;
+  --deco:radial-gradient(ellipse 90% 45% at 50% 108%,rgba(210,122,80,.38),transparent 70%),radial-gradient(ellipse 30% 20% at 15% 100%,rgba(235,181,146,.18),transparent),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9  0 0 0 0 .6  0 0 0 0 .4  0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/200px 200px repeat;
+  --fd:"Barlow Condensed","Arial Narrow",sans-serif;--fz:1.1}
+[data-w="D"] .zi{border-radius:6px;transform:rotate(45deg)}[data-w="D"] .zi{font-size:0}[data-w="D"] .zi::before{content:"🌋";font-size:1.7rem;transform:rotate(-45deg)}
+[data-w="D"] .box h3{text-transform:uppercase;letter-spacing:.06em}
+
+/* Monde 6 · Archipel des Conditions : océan profond, bleu nuit et turquoise discret */
+[data-w="E"]{--bg:#1b2a40;--bg2:#152134;--card:#243651;--card2:#2e4465;--bd:#3f5a7d;--acc:#6bbfbb;--acc2:#b0e0dd;--on:#0f2330;
+  --deco:linear-gradient(180deg,rgba(107,191,187,.14),transparent 45%,rgba(0,0,0,.30)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cg fill='none' stroke='rgba(176,224,221,.16)' stroke-width='1.5'%3E%3Ccircle cx='40' cy='60' r='14'/%3E%3Ccircle cx='120' cy='30' r='6'/%3E%3Ccircle cx='210' cy='90' r='20'/%3E%3Ccircle cx='80' cy='170' r='9'/%3E%3Ccircle cx='170' cy='220' r='13'/%3E%3Ccircle cx='250' cy='200' r='5'/%3E%3Ccircle cx='20' cy='250' r='7'/%3E%3C/g%3E%3C/svg%3E") 0 0/280px 280px repeat;
+  --fd:"Nunito","Trebuchet MS",sans-serif;--fz:1}
+[data-w="E"] .zi{border-radius:50% 50% 50% 8px}
+[data-w="E"] .box{border-radius:18px}
+
+/* Monde 7 · Grotte du While : cristaux, violet grisé et améthyste */
+[data-w="F"]{--bg:#292539;--bg2:#211d2f;--card:#342f47;--card2:#403a57;--bd:#554e72;--acc:#b49be0;--acc2:#d9cdf1;--on:#1f1830;
+  --deco:radial-gradient(ellipse 40% 30% at 78% 14%,rgba(180,155,224,.22),transparent),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cg stroke='rgba(217,205,241,.14)' stroke-width='1'%3E%3Cpolygon points='0,0 130,40 60,130' fill='rgba(180,155,224,.07)'/%3E%3Cpolygon points='130,40 260,0 200,120' fill='rgba(180,155,224,.11)'/%3E%3Cpolygon points='60,130 200,120 120,260' fill='rgba(180,155,224,.06)'/%3E%3Cpolygon points='0,260 60,130 120,260' fill='rgba(217,205,241,.05)'/%3E%3Cpolygon points='200,120 260,260 120,260' fill='rgba(180,155,224,.09)'/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px repeat;
+  --fd:"Raleway","Segoe UI",sans-serif;--fz:1}
+[data-w="F"] .zi{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);border:none;background:color-mix(in srgb,var(--acc) 30%,var(--card2))}
+[data-w="F"] .box{border-left:4px solid var(--acc)}
+
+/* La page d'un niveau prend l'ambiance de son monde */
+/* Ambiance en arrière-plan : motif propre à chaque monde (variable --deco, modifiable ci-dessus) */
+body[data-w]{background:var(--deco),var(--bg);background-attachment:fixed}
+.zone[data-w]{background:var(--deco),var(--card)}
+.zone[data-w] .zi{background-color:var(--card2)}
+body[data-w] header{background:var(--bg2)}

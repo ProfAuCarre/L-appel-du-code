@@ -1,0 +1,16 @@
+/* =====================================================================
+   course.css : cours (diapositives). Volontairement identique pour tous
+   les mondes : sobre, minimaliste, police lisible (Atkinson Hyperlegible).
+   ===================================================================== */
+.slide{--bg:#1f2530;--card:#262d3a;--card2:#303949;--bd:#414b5c;--acc:#9db8d6;--acc2:#c3d4e8;--on:#14181f;--tx:#e4e7ec;--mut:#a3acba;--fd:"Atkinson Hyperlegible",system-ui,sans-serif;--fz:1;
+  background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:28px 32px;max-width:900px;margin:10px auto;font-family:var(--fd)}
+.slide h2{font:700 clamp(1.5rem,4vw,2rem) var(--fd);margin:6px 0 16px;color:var(--tx)}
+.stag{font:700 .8rem var(--fd);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.sgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}@media(max-width:760px){.sgrid{grid-template-columns:1fr}.slide{padding:20px}}
+.stxt{font-size:1.06rem;line-height:1.65}.stxt ul{padding-left:1.2em;margin:0}.stxt li{margin:10px 0}.stxt code{background:rgba(255,255,255,.1);color:var(--acc2)}
+.sex .sl{font:700 .75rem var(--fm);letter-spacing:.08em;color:var(--acc);margin:0 0 4px}
+.sex pre{margin-bottom:12px;min-height:0;background:#161b23}.sex pre.so{color:#a8c9a0}
+.slide .row{margin-top:22px}
+.slide button{background:var(--card2);color:var(--tx);border-color:var(--bd);font-family:var(--fd)}
+.slide button.p{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.slide .ot th{background:var(--card2)}.slide .ot th,.slide .ot td{border-color:var(--bd)}
