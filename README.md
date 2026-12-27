@@ -49,15 +49,13 @@ Le site n'est pas une simple suite d'exercices : c'est **une progression**. Chaq
 
 | Ordre | Monde | Série | Notion nouvelle | Niveaux | Code |
 |---|---|---|---|---|---|
-| 1 | 🖨️ Plaine des Instructions | A – Instructions | `print()`, textes entre guillemets, calculs `+ - * / ** // %`, une instruction par ligne | A1 → A10 | MONDE1 |
+| 1 | 🖨️ Plaine des Instructions | A – Instructions | `print()`, textes entre guillemets, calculs `+ - * / ** // %`, une instruction par ligne | A1 → A15 | MONDE1 |
 | — | 🧮 Atelier des opérations *(facultatif)* | O – Les opérations | priorités, parenthèses, `**`, division euclidienne `//` et `%` | O1 → O10 | MONDE2 |
 | 2 | 🔁 Forêt des Boucles | B – Boucles `for` | répéter un nombre connu de fois, `range()`, indentation à 4 espaces | B1 → B10 | MONDE3 |
 | 3 | 📦 Lac des Variables | C – Variables | mémoriser une valeur, la modifier, convertir un nombre en texte avec `str()` | C1 → C10 | MONDE4 |
 | 4 | ⚙️ Montagne des Fonctions | D – Fonctions | `def`, `return`, paramètres, réutilisation d'un mini-programme | D1 → D10 | MONDE5 |
 | 5 | 🔀 Désert des Conditions | E – Conditions | `if / elif / else`, comparaisons, `and`, `or` | E1 → E10 | MONDE6 |
 | 6 | ♾️ Volcan du While | F – Boucles `while` | répéter tant que…, condition d'arrêt, compteurs et accumulateurs | F1 → F10 | MONDE7 |
-
-Chaque monde rapporte **100 XP** (10 niveaux × 10 XP), soit **800 XP** pour l'ensemble du site.
 
 ### L'intérieur d'un monde
 
