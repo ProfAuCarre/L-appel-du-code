@@ -41,6 +41,59 @@ Le bouton **🔒** (« Codes des mondes et accès professeur ») permet :
 
 ---
 
+## 🌍 Les mondes : une progression des apprentissages
+
+Le site n'est pas une simple suite d'exercices : c'est **une progression**. Chaque monde introduit **une seule notion nouvelle**, la fait manipuler dans des exercices courts, puis la met en œuvre dans des parcours voiture. On ne franchit le monde suivant qu'une fois les 10 niveaux du monde courant validés.
+
+### L'ordre des mondes
+
+| Ordre | Monde | Série | Notion nouvelle | Niveaux | Code |
+|---|---|---|---|---|---|
+| 1 | 🖨️ Plaine des Instructions | A – Instructions | `print()`, textes entre guillemets, calculs `+ - * / ** // %`, une instruction par ligne | A1 → A10 | MONDE1 |
+| — | 🧮 Atelier des opérations *(facultatif)* | O – Les opérations | priorités, parenthèses, `**`, division euclidienne `//` et `%` | O1 → O10 | MONDE2 |
+| 2 | 🔁 Forêt des Boucles | B – Boucles `for` | répéter un nombre connu de fois, `range()`, indentation à 4 espaces | B1 → B10 | MONDE3 |
+| 3 | 📦 Lac des Variables | C – Variables | mémoriser une valeur, la modifier, convertir un nombre en texte avec `str()` | C1 → C10 | MONDE4 |
+| 4 | ⚙️ Montagne des Fonctions | D – Fonctions | `def`, `return`, paramètres, réutilisation d'un mini-programme | D1 → D10 | MONDE5 |
+| 5 | 🔀 Désert des Conditions | E – Conditions | `if / elif / else`, comparaisons, `and`, `or` | E1 → E10 | MONDE6 |
+| 6 | ♾️ Volcan du While | F – Boucles `while` | répéter tant que…, condition d'arrêt, compteurs et accumulateurs | F1 → F10 | MONDE7 |
+
+Chaque monde rapporte **100 XP** (10 niveaux × 10 XP), soit **800 XP** pour l'ensemble du site.
+
+### L'intérieur d'un monde
+
+Tous les mondes suivent la même structure :
+
+- **un cours** (bouton *📘 Cours de la série*) : quelques points courts, avec exemples à exécuter ;
+- **des niveaux d'application**, qui introduisent la notion pas à pas ;
+- **3 niveaux ★ de renforcement**, qui demandent de combiner ce que le monde vient d'apprendre ;
+- **des parcours voiture** répartis dans les niveaux, pour exécuter la notion dans une situation concrète ;
+- **des coups de pouce** 💡, qui apparaissent après 2 essais ratés ;
+- **un programme à trous** 🧩, qui apparaît après 4 essais ratés — et qui n'est accessible qu'après avoir corrigé 3 petits programmes comportant une erreur.
+
+### Les contrôles de la voiture arrivent au fil des mondes
+
+La voiture n'est pas équipée de toutes ses commandes dès le départ : chaque commande est introduite dans un monde précis, et la fiche *Contrôles de la voiture* n'affiche que celles déjà rencontrées.
+
+| Commande | Introduite au niveau | Monde |
+|---|---|---|
+| `avancer()` / `avancer(k)` | A4 | 🖨️ Plaine des Instructions |
+| `tourner_droite()` / `tourner_gauche()` | A5 | 🖨️ Plaine des Instructions |
+| `ramasser()` | B3 | 🔁 Forêt des Boucles |
+| `devant_libre()` | E4 | 🔀 Désert des Conditions |
+| `sur_etoile()` | F3 | ♾️ Volcan du While |
+| `sur_drapeau()` | F5 | ♾️ Volcan du While |
+
+Un niveau voiture est validé quand la voiture est sur le drapeau 🏁 **et** que toutes les étoiles ⭐ ont été ramassées ; heurter un mur ou sortir de la grille fait échouer le programme.
+
+### Règles de déblocage
+
+- un monde s'ouvre lorsque les **10 niveaux du monde précédent** sont validés ;
+- l'**Atelier des opérations** est facultatif : il s'ouvre dès le niveau **A3**, et son contenu n'est pas obligatoire pour avancer dans l'aventure ;
+- un **code de monde** débloque un seul monde à l'avance ;
+- le **code professeur** débloque l'ensemble du site et affiche la liste des codes ;
+
+---
+
 ## 🗂️ Structure du dépôt
 
     L-appel-du-code/
